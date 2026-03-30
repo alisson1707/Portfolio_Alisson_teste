@@ -149,19 +149,37 @@
    <form>
         <fieldset>
 
-                <legend>Fale comigo</legend>
+        <legend>Fale comigo</legend>
 
-                <label >Nome:</label><br>
-                <input type="email" required><br><br>
+        <label>Nome:</label><br>
+        <input type="text" required><br><br>
 
-                <label >Email:</label><br>
-                <input type="email" required><br><br>
+        <label>Email:</label><br>
+        <input type="text" required><br><br>
 
-                <label >Telefone:</label><br>
-                <input type="tel" placeholder="(86) 99999-9999"><br><br>
-                
-                <label >Mensagem:</label><br>
-                <textarea required></textarea><br><br>
+        <label>Telefone:</label><br>
+        <input type="tel" placeholder="(86) 99999-9999"><br><br>
+
+        <!-- RADIO (escolher uma opção) -->
+        <label>Como nos conheceu?</label><br>
+        <input type="radio" name="conheceu" value="instagram"> Instagram<br>
+        <input type="radio" name="conheceu" value="github"> GitHub<br>
+        <input type="radio" name="conheceu" value="amigo"> Indicação de amigo<br>
+        <input type="radio" name="conheceu" value="outro"> Outro<br><br>
+
+       
+        <label>O que você procura?</label><br>
+        <input type="checkbox" name="interesse" value="site"> Criação de site<br>
+        <input type="checkbox" name="interesse" value="design"> Design<br>
+        <input type="checkbox" name="interesse" value="sistema"> Sistema<br><br>
+
+        
+        <label>Nível de urgência:</label><br>
+        <input type="range" min="0" max="10"><br><br>
+
+        
+        <label>Mensagem:</label><br>
+        <textarea rows="4" cols="40" required></textarea><br><br>
 
                 <button type="submit">Enviar</button>
             </fieldset>
