@@ -1,18 +1,150 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PORTIFOLIO - Álisson</title>
 
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link href="https://unpkg.com/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-</head>
+
+     <style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(10, 10, 10);
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #111;
+    padding: 20px;
+    border-bottom: 2px solid #333;
+    text-align: center;
+}
+
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #ccc;
+}
+
+nav a:hover {
+    color: white;
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background-color: #111;
+}
+
+.perfil {
+    float: right;
+    margin-left: 15px;
+    border-radius: 10px;
+}
+
+#cabecalho h1 {
+    color: white;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #444;
+    text-align: center;
+}
+
+th {
+    background-color: #222;
+}
+
+form {
+    margin-top: 15px;
+}
+
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background-color: #6c63ff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #4b45c4;
+}
+
+h1{
+    color:rgb(252, 252, 252);
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #333;
+    margin-top: 20px;
+}
+footer a {
+    color: #8a2be2;
+    text-decoration: none;
+}
+footer i {
+    margin-right: 5px;
+}
+
+</style>
+
+    </head>
 <body>
 
+    
   <header>
         <h1>Álisson Ramires S. da Silva</h1>
-  
+        
     <nav>
         <ul>
             <li><a href =#sobre >Sobre</a></li>
@@ -21,12 +153,13 @@
             <li><a href="#habilidades">Habilidades</a></li>
             <li><a href="#contato">Contato</a></li>
             <p>Piripiri - Piauí</p>
+
         </ul>
     </nav>
 </header> 
 
 <main>
-    <section id="sobre">
+    <section id="sobre" class="card">
         <h2>Sobre mim</h2>
 
         <img src="img/Imagem .jpg" alt="Foto Álisson" width="150" style="float: right; margin-left: 10px;">
@@ -43,18 +176,18 @@
         
     </section>
         
-        <section id="formacao">
+        <section id="formacao" class="card">
             <h2>Formação</h2>
          <p>Análise e Desenvolvimento de Sistemas - IFPI</p>
         </section>
 
-          <section id="experiencia">
+          <section id="experiencia" class="card">
         <h2>Experiência</h2>
             <p>Projetos acadêmicos com foco em desenvolvimento web.</p>
         </section>
 
 
-    <section id="projetos">
+    <section id="projetos" class="card">
         <h2>Projetos</h2>
 
         <dl>
@@ -73,7 +206,7 @@
         </dl>
     </section>
 
-    <section>
+    <section class="card">
 
         <h2>Objetivo</h2>
        
@@ -84,19 +217,62 @@
             na área da tecnologia da informação. Sempre com responsabilidade e dedicação.<br>
             </p>
        
-
+            <style>
+                h2 , p{
+                    color:aliceblue
+                }
+                dd{
+                    color: aliceblue;
+                }
+                section{
+                    color: aliceblue;
+                }
+                dt strong{
+                    color: rgb(72, 133, 74);
+                }
+                 strong{
+                    color:rgb(49, 109, 238);
+                }
+            </style>
     </section>
 
 
-    <section id="habilidades">
+    <section id="habilidades" class="card">
         <h2>Habilidades</h2>
 
+  <style>
+    table tr:nth-child(1){
+            background-color:blue;
+            color:aliceblue
+    }
+        table tr:nth-child(2){
+            background-color:coral;
+            color:black;
+        }
+        table tr:nth-child(3){
+            background-color:blueviolet;
+            color:black
+        }
+        table tr:nth-child(4){
+            background-color:rgb(206, 206, 17);
+            color:rgb(27, 24, 24)
+        }
+        table tr:nth-child(5){
+            background-color:steelblue
+        }
+        table tr:nth-child(6){
+            background-color:orangered;
+        }
+       </style>
+
   <table border="1">
+  
             <thead>
                 <tr>
                     <th>Tecnologia</th>
                     <th>Nível</th>
                     <th>Tempo</th>
+
                 </tr>
             </thead>
 
@@ -105,6 +281,7 @@
                     <td>TypeScript</td>
                     <td>Básico</td>
                     <td>1 ano</td>
+
                 </tr>
 
                 <tr>
@@ -112,6 +289,8 @@
                     <td>Básico</td>
                     <td>6 meses</td>
 
+                </tr>
+                
                 <tr>
                     <td>CSS</td>
                     <td>Básico</td>
@@ -122,11 +301,15 @@
                     <td>Básico</td>
                     <td>6 meses</td>
 
+                </tr>
+
                 <tr>
                     <td>PostgreSQL</td>
                     <td>Básico</td>
                     <td>6 meses</td>
                     
+                </tr>
+
                 <tr>
                     <td>Git e GitHub</td>
                     <td>Básico</td>
@@ -143,7 +326,7 @@
         </table>
     </section>
 
-<section id="contato">
+<section id="contato" class="card">
   <h2>Contato</h2>
 
    <form>
@@ -160,7 +343,7 @@
         <label>Telefone:</label><br>
         <input type="tel" placeholder="(86) 99999-9999"><br><br>
 
-        <!-- RADIO (escolher uma opção) -->
+        
         <label>Como nos conheceu?</label><br>
         <input type="radio" name="conheceu" value="instagram"> Instagram<br>
         <input type="radio" name="conheceu" value="github"> GitHub<br>
@@ -182,6 +365,11 @@
         <textarea rows="4" cols="40" required></textarea><br><br>
 
                 <button type="submit">Enviar</button>
+                <style>
+                    form,fieldset,label,input,td,tfoot,dl{
+                        color:aliceblue;
+                    }
+                </style>
             </fieldset>
         </form>    
 </section>
@@ -200,11 +388,27 @@
     </a><br>
     <a href="https://www.linkedin.com/in/alisson-ramires/" target="_blank">
         <i class="bi bi-linkedin"></i>LinkedIn
+
+        <style>
+            i{
+                color: rgb(248, 248, 247);
+            }
+            a{
+                color: rgb(103, 34, 160);
+            }
+            p{
+                color: antiquewhite;
+            }
+        </style>
     </a> 
 
     <p>&copy; 2026 Álisson Ramires S. da Silva. Todos os direitos reservados.</p>
 </footer>
 
+<style>
+    
+
+</style>
    </main>
 </body>
 </html>
